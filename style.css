@@ -1,0 +1,55 @@
+html {
+  background-color:rgb(89, 206, 167)
+}
+
+.color-title {
+  font-weight: normal
+}
+
+img {
+  height:200px
+}
+
+#red {
+  color:red;
+}
+
+#orange {
+  color:orange;
+}
+
+#yellow {
+  color:yellow;
+}
+
+#green {
+  color:green;
+}
+
+#blue {
+  color:blue;
+}
+
+#purple {
+  color:rgb(128, 0, 128);
+}
+
+#pink {
+  color:rgb(255, 192, 203);
+}
+
+#brown {
+  color:brown;
+}
+
+#gray {
+  color:gray
+}
+
+#white {
+  color:white
+}
+
+
+
+
